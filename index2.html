@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IchiBot - Chat Interface</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="header-left">
+                <button id="backBtn" class="back-btn" onclick="window.location.href='landing.html'">← Kembali</button>
+                <h1>IchiBot</h1>
+            </div>
+            <button id="clearBtn" class="clear-btn">Hapus Riwayat</button>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                <p>Selamat datang! Silakan mulai percakapan.</p>
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <textarea 
+                id="userInput" 
+                class="chat-input" 
+                placeholder="Ketik pesan Anda di sini..."
+                rows="1"
+            ></textarea>
+            <button id="sendBtn" class="send-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

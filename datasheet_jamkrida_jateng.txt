@@ -1,0 +1,102 @@
+=== MEGA-DATASHEET: PT JAMKRIDA JATENG (EDISI SUPER LENGKAP - INTERNAL & EKSTERNAL) ===
+
+1. INFORMASI KORPORASI UTAMA
+- Nama Perusahaan : PT Penjaminan Kredit Daerah Jawa Tengah
+- Nama Singkat    : PT Jamkrida Jateng
+- Tanggal Berdiri : 6 Desember 2014
+- Dasar Hukum     : Perda Prov Jateng No. 2/2014
+- Izin OJK        : KEP-5/D.05/2015
+- Sektor          : Penjaminan (Asuransi/Keuangan Non-Bank)
+
+2. BUDAYA PERUSAHAAN & NILAI INTERNAL (INTERNAL CULTURE)
+A. Core Values (PIMIS):
+- Profesional: Memiliki kompetensi tinggi dan bertanggung jawab penuh pada tugas.
+- Integritas: Jujur, transparan, dan menjunjung tinggi kode etik kerja.
+- Melayani: Memberikan pelayanan terbaik melebihi ekspektasi nasabah/mitra.
+- Inovatif: Selalu mencari solusi kreatif dalam menghadapi perubahan pasar digital.
+- Sinergi: Membangun kerjasama yang harmonis baik internal maupun eksternal.
+
+B. Etos Kerja Internal:
+Perusahaan menerapkan "Performance-Based Culture". Setiap karyawan memiliki KPI (Key Performance Indicator) individu yang ditinjau setiap semester. Lingkungan kerja didesain semi-formal untuk mendorong kolaborasi antar divisi.
+
+3. MANAJEMEN SUMBER DAYA MANUSIA (HR MANAGEMENT)
+A. Sistem Rekrutmen:
+Rekrutmen dilakukan secara terbuka dan profesional (Management Trainee untuk level staf) dengan kriteria utama: Integritas tinggi, penguasaan analisis laporan keuangan, dan kemampuan komunikasi.
+
+B. Pengembangan SDM:
+- Jamkrida Academy: Program pelatihan internal rutin tentang manajemen risiko kredit.
+- Sertifikasi Profesi: Dukungan biaya 100% untuk sertifikasi penjaminan dan manajemen risiko OJK.
+
+C. Kesejahteraan Karyawan (Benefits):
+- Gaji Kompetitif: Di atas rata-rata industri perbankan daerah.
+- Tunjangan: Kesehatan (Asuransi swasta + BPJS), Transportasi, Makan, dan Bonus Tahunan (Tantiem berdasarkan laba bersih).
+- Fasilitas: Mess untuk karyawan mutasi, Pinjaman Karyawan (Bunga rendah), dan Program Outbound tahunan.
+
+4. INFRASTRUKTUR IT INTERNAL & KEAMANAN DATA
+A. Core System Internal:
+- Enterprise Resource Planning (ERP): Mengelola keuangan, akuntansi, dan pengadaan barang secara terintegrasi.
+- HRIS (Human Resource Information System): Portal mandiri karyawan untuk presensi, slip gaji, dan pengajuan cuti.
+- Document Management System (DMS): Digitalisasi seluruh berkas penjaminan untuk meminimalkan penggunaan kertas (Paperless Office).
+
+B. Keamanan Data:
+- Data Center (DC) & Disaster Recovery Center (DRC): Memenuhi standar Tier-3 untuk menjamin operasional 24/7.
+- Firewall & Antivirus: Perlindungan tingkat lanjut untuk data perbankan yang bersifat rahasia.
+- Backup Data: Dilakukan secara otomatis setiap jam (Incremental Backup).
+
+5. STANDAR OPERASIONAL (SOP) & AUDIT INTERNAL
+A. Komite-Komite Internal:
+- Komite Audit: Mengawasi efektivitas audit internal selaras dengan standar GCG.
+- Komite Pemantau Risiko: Meninjau eksposur risiko penjaminan secara mingguan.
+- Komite Remunerasi & Nominasi: Mengatur kebijakan SDM dan kesejahteraan.
+
+B. Audit Berkala:
+- Internal Audit: Melakukan pemeriksaan operasional ke kantor-kantor cabang setiap 3 bulan.
+- Eksternal Audit: Oleh Kantor Akuntan Publik (KAP) bereputasi nasional dan BPKP (Badan Pengawasan Keuangan dan Pembangunan).
+
+6. KEBIJAKAN ANTI-KORUPSI & ETIKA (INTERNAL GOVERNANCE)
+A. Whistleblowing System (WBS):
+Kanal pengaduan anonim bagi karyawan atau mitra yang mengetahui adanya praktik kecurangan (fraud), gratifikasi, atau pungli di internal Jamkrida.
+
+B. Pakta Integritas:
+Setiap karyawan dan Direksi wajib menandatangani pakta integritas setiap tahun sebagai janji untuk menolak segala bentuk suap.
+
+C. Satuan Kerja Manajemen Risiko (SKMR):
+Unit khusus yang memantau setiap transaksi besar untuk memastikan tidak ada konflik kepentingan.
+
+7. KOMUNIKASI & KOORDINASI INTERNAL
+- Morning Briefing: Dilakukan di setiap divisi untuk menyelaraskan target harian.
+- Town Hall Meeting: Pertemuan seluruh karyawan dengan Direksi setiap kuartal untuk transparansi kondisi keuangan perusahaan.
+- J-Connect (Internal App): Platform komunikasi dan berita internal perusahaan.
+
+8. KATALOG LENGKAP PRODUK PENJAMINAN (EKSTERNAL)
+A. Penjaminan Kredit Modal Kerja (KMK)
+B. Penjaminan Kredit Investasi (KI)
+C. Penjaminan Kredit Konstruksi & Pengadaan
+D. Suretyship (Bid, Performance, Advance Payment Bond)
+E. Penjaminan Kredit Mikro (PKM)
+F. Penjaminan KUR (Kredit Usaha Rakyat)
+
+9. ALUR PROSES BISNIS (RECAP)
+1) Permohonan oleh Bank melalui E-Penjaminan.
+2) Analisis Underwriting oleh Jamkrida.
+3) Persetujuan & Penerbitan Sertifikat Digital.
+4) Monitoring Kolektibilitas.
+5) Proses Klaim jika terjadi default.
+
+10. STATISTIK KINERJA & TARGET (DUMMY 2025)
+- Total Asset: Rp 550 Miliar
+- Laba Bersih: Rp 22 Miliar
+- Rasio Kecukupan Modal: Sangat Sehat (Sesuai POJK)
+- Target 2026: Digitalisasi 100% proses klaim dan ekspansi ke sektor ekonomi kreatif.
+
+11. JARINGAN KANTOR CABANG
+- Pusat: Semarang
+- Cabang: Surakarta, Purwokerto, Pekalongan, Pati.
+
+12. FAQ ( INTERNAL & EKSTERNAL)
+- T: Bagaimana Jamkrida merekrut karyawan?
+- J: Melalui pengumuman resmi di website dan media sosial, prosesnya murni kompetensi.
+- T: Apa software utama yang dipakai admin penjaminan?
+- J: Aplikasi E-Penjaminan yang dikembangkan secara internal (In-house development).
+
+=== AKHIR MEGA-DATASHEET ===
